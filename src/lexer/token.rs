@@ -1,4 +1,5 @@
 /// All Possible Token Types
+#[derive(Debug)]
 pub enum TokenType {
 
     /// Special Token Type Helpers
@@ -62,10 +63,20 @@ impl TokenType {
             TokenType::Const => "const",
         }
     }
-    
 }
 
+impl PartialEq for TokenType {
+    fn eq(&self, other: &Self) -> bool {
+        if self == other {
+            true
+        } else {
+            false
+        }
+    }
+}
+
+#[derive(Debug)]
 pub struct Token {
-    token_type: TokenType,
-    literal: &'static str,
+    pub token_type: TokenType,
+    pub literal: &'static str,
 }

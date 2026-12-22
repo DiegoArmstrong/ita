@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/eva.png" alt="Project Logo" width="200">
+</p>
+
 # ita
 A programming language that prioritizes the little things: bits, registers, microseconds, and more.
 
